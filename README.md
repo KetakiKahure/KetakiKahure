@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**KetakiKahure/KetakiKahure** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Ketaki
 
-Here are some ideas to get you started:
+🚀 Full Stack Developer | Building scalable web apps | Exploring AI integration  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+☆ 🔭 I work on full-stack applications using MERN stack
+☆ 💡 Interested in building products that combine web + intelligent features   
+☆ 🌱 I’m currently learning backend optimization, system design & real-world scalability  
+
+---
+
+☆ 💬 Ask me about  
+  • Full Stack Development (React, Node.js, Express, MongoDB)  
+  • REST APIs, Authentication (JWT), Backend Logic  
+
+---
+
+☆ 🛠️ Tech Stack  
+  • JavaScript | React | Node.js | Express | MongoDB | PostgreSQL | Tailwind  
+
+---
+
+☆ How to reach me  
+  📧 Gmail: kahureketaki4@gmail.com  
+  💼 [LinkedIn](https://www.linkedin.com/in/ketakikahure)
