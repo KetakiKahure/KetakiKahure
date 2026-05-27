@@ -1,27 +1,40 @@
-
 # Hi 👋, I'm Ketaki
 
-🚀 Full Stack Developer | Building scalable web apps | Exploring AI integration  
+🚀 Full-Stack Developer passionate about building scalable web applications, modern user experiences, and data-driven solutions.
 
 ---
 
-☆ 🔭 I work on full-stack applications using MERN stack
-☆ 💡 Interested in building products that combine web + intelligent features   
-☆ 🌱 I’m currently learning backend optimization, system design & real-world scalability  
+### 👩‍💻 About Me
+- 🔭 Building full-stack applications using the MERN stack
+- 💡 Interested in AI-powered products & intelligent web experiences
+- 🌱 Currently learning backend optimization, system design & scalable architectures
+- ⚡ Focused on clean UI, performance, and real-world problem solving
 
 ---
 
-☆ 💬 Ask me about  
-  • Full Stack Development (React, Node.js, Express, MongoDB)  
-  • REST APIs, Authentication (JWT), Backend Logic  
+### 💬 Ask Me About
+- Frontend Development (React, JavaScript, Tailwind CSS)
+- Backend Development (Node.js, Express.js, REST APIs)
+- Authentication & API Integration
+- Dashboards, Data Analytics & Power BI
 
 ---
 
-☆ 🛠️ Tech Stack  
-  • JavaScript | React | Node.js | Express | MongoDB | PostgreSQL | Tailwind  
+### 🛠️ Tech Stack
+#### Frontend
+JavaScript • React • HTML • CSS • Tailwind CSS
+
+#### Backend
+Node.js • Express.js • REST APIs
+
+#### Database & Tools
+MongoDB • PostgreSQL • Git • GitHub
+
+#### Cloud & Analytics
+AWS • Power BI • Python
 
 ---
 
-☆ How to reach me  
-  📧 Gmail: kahureketaki4@gmail.com  
-  💼 [LinkedIn](https://www.linkedin.com/in/ketakikahure)
+### 📫 Connect With Me
+📧 Email: **kahureketaki4@gmail.com**  
+💼 LinkedIn: [linkedin.com/in/ketakikahure](https://www.linkedin.com/in/ketakikahure)
